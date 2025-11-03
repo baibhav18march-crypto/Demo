@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS: External vs Internal vs Inline</title>
+
+  <!-- External CSS file -->
+   <style>
+    .external {
+      background: #345f8e;
+      color: #1b3a57;
+      padding: 8px 0;
+      margin-bottom: 16px;
+    }
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS -->
+  <style>
+    .internal {
+      background: #f3e2a9;
+      color: #a87b00;
+      padding: 8px 0;
+      margin-bottom: 16px;
+    }
+    <link rel="stylesheet" href="styles.css">
+  </style>
+</head>
+<body>
+  <h1>CSS: External vs Internal vs Inline</h1>
+  <p>Open DevTools and inspect each box to see where the styles come from.</p>
+
+  <h2>External CSS</h2>
+  <div class="external">
+    Styled by <b>external</b> CSS from <code>styles.css</code>.
+  </div>
+
+  <h2>Internal CSS</h2>
+  <div class="internal">
+    Styled by <b>internal</b> CSS in the <code>&lt;style&gt;</code> tag of this page.
+  </div>
+
+  <h2>Inline CSS</h2>
+  <div style="background: #e4f3e7; color: #783523; padding: 8px 0; margin-bottom: 16px;">
+    Styled by <b>inline</b> CSS via the <code>style=""</code> attribute on this element.
+  </div>
+</body>
+</html>
